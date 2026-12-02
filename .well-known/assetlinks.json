@@ -1,1 +1,16 @@
 
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.gitvismarsantosh.twa",
+      "sha256_cert_fingerprints": [
+        "57:40:77:9E:12:0A:9B:51:C0:A1:89:C8:C6:B4:93:02:71:CC:8D:BF:1B:96:D3:6D:C9:75:F2:67:60:7F:7E:B3"
+      ]
+    }
+  }
+]
+
